@@ -1,0 +1,802 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本欧洲独立网站_日欧独立设计师品牌官网_小众独立站精选</title>
+<meta name="description" content="日本欧洲独立网站精选指南，收录日欧独立设计师品牌与独立站资源，提供选品解析、品牌资讯与独立网站推荐，助你发现小众而优质的日欧独立品牌。">
+<meta name="keywords" content="日本欧洲独立网站,独立设计师品牌,日本独立站,欧洲独立站,小众品牌">
+<link rel="canonical" href="https://www.nichiou-indie.example/">
+<meta property="og:title" content="日本欧洲独立网站_日欧独立设计师品牌官网_小众独立站精选">
+<meta property="og:description" content="日本欧洲独立网站精选指南，收录日欧独立设计师品牌与独立站资源，提供选品解析、品牌资讯与独立网站推荐。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --primary:#1f6f6b;
+  --primary-dark:#15514e;
+  --primary-light:#e6f2f1;
+  --accent:#c9723b;
+  --accent-light:#fbeee5;
+  --ink:#1c2426;
+  --ink-soft:#4a5a5c;
+  --line:#dbe4e3;
+  --bg:#f7faf9;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(28,36,38,.08);
+  --shadow-lg:0 14px 40px rgba(28,36,38,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"Helvetica Neue","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.container{width:min(1180px,92%);margin-inline:auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.02em;
+  color:var(--primary-dark);white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.logo:hover{text-decoration:none;color:var(--primary-dark);}
+.nav-links{display:flex;gap:1.5rem;align-items:center;list-style:none;}
+.nav-links a{
+  color:var(--ink-soft);font-size:.95rem;font-weight:600;
+  padding:.3rem 0;border-bottom:2px solid transparent;
+}
+.nav-links a:hover,.nav-links a.active{
+  color:var(--primary);border-bottom-color:var(--accent);text-decoration:none;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:8px;padding:.45rem .7rem;cursor:pointer;color:var(--primary-dark);
+  font-size:1.1rem;line-height:1;
+}
+.nav-toggle:hover{background:var(--primary-light);}
+
+/* Hero */
+.hero{
+  background:linear-gradient(150deg,#134b48 0%,#1f6f6b 55%,#2f8a7f 100%);
+  color:#f2faf9;padding:5rem 0 4rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;
+  border-radius:50%;background:rgba(201,114,59,.22);filter:blur(10px);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center;
+  position:relative;z-index:1;
+}
+.hero-kicker{
+  display:inline-block;font-size:.82rem;letter-spacing:.18em;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .9rem;border-radius:999px;margin-bottom:1.2rem;
+}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.32;margin-bottom:1.1rem;font-weight:800;}
+.hero h1 em{font-style:normal;color:#ffd9bf;}
+.hero p{color:#d8ece9;max-width:36em;margin-bottom:1.8rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;}
+.btn{
+  display:inline-block;padding:.75rem 1.6rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#b5632f;text-decoration:none;color:#fff;transform:translateY(-2px);box-shadow:var(--shadow);}
+.btn-ghost{background:transparent;color:#f2faf9;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.hero-stats{display:flex;gap:2rem;margin-top:2.4rem;flex-wrap:wrap;}
+.hero-stats strong{display:block;font-size:1.5rem;color:#ffd9bf;}
+.hero-stats span{font-size:.85rem;color:#c6e0dd;}
+.hero-visual{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid rgba(255,255,255,.25);
+}
+.hero-visual img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;}
+
+/* Section shared */
+section{padding:4.5rem 0;}
+.section-head{max-width:44rem;margin-bottom:2.6rem;}
+.eyebrow{
+  color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:.16em;
+  text-transform:uppercase;margin-bottom:.6rem;display:block;
+}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.35;margin-bottom:.9rem;color:var(--primary-dark);}
+h3{font-size:1.12rem;margin-bottom:.5rem;color:var(--ink);}
+.section-head p{color:var(--ink-soft);}
+.alt-bg{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2.4rem;align-items:center;}
+.about-text p{margin-bottom:1rem;color:var(--ink-soft);}
+.about-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.about-img img{aspect-ratio:5/4;object-fit:cover;width:100%;}
+.about-list{list-style:none;margin-top:1.2rem;display:grid;gap:.7rem;}
+.about-list li{
+  padding-left:1.6rem;position:relative;color:var(--ink-soft);font-size:.96rem;
+}
+.about-list li::before{
+  content:"◆";position:absolute;left:0;top:0;color:var(--accent);font-size:.8rem;
+}
+
+/* Cards grid */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.6rem;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--primary);}
+.card-img{overflow:hidden;}
+.card-img img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s ease;}
+.card:hover .card-img img{transform:scale(1.05);}
+.card-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.tag{
+  display:inline-block;align-self:flex-start;font-size:.72rem;font-weight:700;
+  letter-spacing:.08em;color:var(--primary-dark);background:var(--primary-light);
+  padding:.18rem .6rem;border-radius:999px;
+}
+.tag.warm{color:#8a4317;background:var(--accent-light);}
+.card p{font-size:.92rem;color:var(--ink-soft);flex:1;}
+.card-meta{font-size:.8rem;color:#7b8b8d;display:flex;gap:.9rem;flex-wrap:wrap;}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2rem;}
+.filter-btn{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.45rem 1.1rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .2s ease;
+}
+.filter-btn:hover{border-color:var(--primary);color:var(--primary);}
+.filter-btn.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+.filter-empty{
+  display:none;padding:2rem;text-align:center;color:var(--ink-soft);
+  background:var(--white);border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* Guide / steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;counter-reset:step;}
+.step{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.8rem 1.5rem;position:relative;transition:box-shadow .25s ease,border-color .25s ease;
+}
+.step:hover{box-shadow:var(--shadow);border-color:var(--accent);}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:2.2rem;font-weight:800;color:var(--primary-light);
+  display:block;line-height:1;margin-bottom:.8rem;
+  -webkit-text-stroke:1px var(--primary);color:transparent;
+}
+.step h3{margin-bottom:.5rem;}
+.step p{font-size:.92rem;color:var(--ink-soft);}
+
+/* News */
+.news-list{display:grid;gap:1.2rem;}
+.news-item{
+  display:grid;grid-template-columns:130px 1fr auto;gap:1.4rem;align-items:center;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.3rem;transition:border-color .2s ease,box-shadow .2s ease;
+}
+.news-item:hover{border-color:var(--primary);box-shadow:var(--shadow);}
+.news-date{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.04em;}
+.news-item h3{font-size:1rem;margin-bottom:.15rem;}
+.news-item p{font-size:.88rem;color:var(--ink-soft);}
+.news-arrow{color:var(--primary);font-weight:700;font-size:1.1rem;}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:52rem;}
+.faq-item{
+  background:var(--white);border:1px solid var(--line);border-radius:10px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1.05rem 1.3rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{background:var(--primary-light);}
+.faq-q .icon{color:var(--accent);font-size:1.2rem;transition:transform .25s ease;flex-shrink:0;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+.faq-a p{padding:0 1.3rem 1.15rem;font-size:.93rem;color:var(--ink-soft);}
+.faq-item.open .faq-a{max-height:340px;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--primary-dark),var(--primary));
+  color:#eef8f6;border-radius:var(--radius);padding:3rem 2.2rem;
+  display:grid;grid-template-columns:1.4fr .6fr;gap:2rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.7rem;}
+.cta-band p{color:#cfe6e2;font-size:.96rem;}
+
+/* Engagement bar */
+.engage{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2.2rem;}
+.engage button{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.55rem 1.1rem;border-radius:999px;cursor:pointer;font-size:.9rem;font-weight:600;
+  font-family:inherit;transition:all .2s ease;
+}
+.engage button:hover{border-color:var(--primary);color:var(--primary);}
+.engage button.on{background:var(--primary);border-color:var(--primary);color:#fff;}
+.engage button.like-on{background:var(--accent);border-color:var(--accent);color:#fff;}
+
+/* Footer */
+.site-footer{
+  background:#122c2b;color:#a9c3c0;padding:3.5rem 0 2rem;font-size:.92rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2.5rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:1rem;font-weight:700;}
+.site-footer ul{list-style:none;display:grid;gap:.55rem;}
+.site-footer a{color:#a9c3c0;}
+.site-footer a:hover{color:#ffd9bf;text-decoration:none;}
+.footer-brand p{max-width:26em;line-height:1.8;margin-top:.6rem;color:#8fada9;}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:1.5rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.8rem;
+  font-size:.82rem;color:#7d9b97;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow-lg);z-index:200;
+  transition:transform .35s cubic-bezier(.2,.9,.3,1.2);pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--primary);color:#fff;font-size:1.2rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:all .25s ease;z-index:100;
+}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{background:var(--accent);transform:translateY(-3px);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .about-grid{grid-template-columns:1fr;}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta-band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15.5px;}
+  .nav-toggle{display:inline-flex;align-items:center;gap:.3rem;}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:var(--white);border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    padding:0 4%;
+  }
+  .nav-links.open{max-height:360px;}
+  .nav-links li{border-top:1px solid var(--line);}
+  .nav-links a{display:block;padding:.85rem 0;}
+  .site-header{position:sticky;}
+  .nav-wrap{position:relative;}
+  section{padding:3.2rem 0;}
+  .hero{padding:3.4rem 0 3rem;}
+  .hero-stats{gap:1.4rem;}
+  .steps{grid-template-columns:1fr;}
+  .news-item{grid-template-columns:1fr;gap:.5rem;}
+  .news-arrow{display:none;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .about-img{order:-1;}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-actions .btn{width:100%;text-align:center;}
+  .cards{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo">日本欧洲<span>独立网站</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">关于本站</a></li>
+        <li><a href="#brands">独立品牌</a></li>
+        <li><a href="#guide">选购指南</a></li>
+        <li><a href="#news">品牌资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-kicker">日欧独立品牌观察站</span>
+        <h1 id="heroTitle">日本欧洲独立网站，<em>发现不喧哗的小众好设计</em></h1>
+        <p>从东京的巷子里到里斯本的海边，我们持续整理日本与欧洲的独立设计师品牌与独立网站，把工艺、材质与生活方式背后的故事讲清楚，让每一次购买都更接近真实的创作者。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#brands">浏览独立品牌</a>
+          <a class="btn btn-ghost" href="#guide">查看选购指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>120+</strong><span>日欧独立品牌收录</span></div>
+          <div><strong>18</strong><span>城市与工坊走访</span></div>
+          <div><strong>2019</strong><span>持续更新至今</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=80" alt="日本与欧洲独立设计师品牌店铺陈列，木质货架上摆放手作服饰与器物" loading="eager" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">About Us</span>
+        <h2 id="aboutTitle">为什么我们需要一份「日本欧洲独立网站」清单</h2>
+        <p>当主流平台越来越同质化，独立网站成为理解一个地区审美与工艺最直接的入口。我们做的，是把这些入口整理成可读、可信、可追溯的索引。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>日本欧洲独立网站，指的是由日本与欧洲本地设计师、工坊或小型团队自主运营的品牌官网。它们通常规模不大，却往往保留着完整的创作链条：从选料、打样到包装与售后，都由同一群人负责。这种结构让品牌在细节上更有坚持，也让消费者能通过独立网站直接看到作品背后的逻辑。</p>
+          <p>本站以长期观察的方式收录这些独立网站，按地区、品类与创作风格建立分类。我们不追逐短期流行，而是更关注那些已经稳定运营三年以上、有明确工艺来源与设计语言的品牌。对读者而言，这份清单既可作为购买前的参考资料，也可当作理解日欧生活美学的窗口。</p>
+          <ul class="about-list">
+            <li>日本欧洲独立网站按地区与品类双重分类，方便按需检索</li>
+            <li>每条收录均标注品牌所在地、创立年份与主打工艺</li>
+            <li>独立设计师品牌资讯持续更新，不谈虚构榜单</li>
+            <li>所有点评基于公开资料与实地走访笔记整理</li>
+          </ul>
+        </div>
+        <div class="about-img">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=80" alt="欧洲独立设计师工作室内的工作台，摆放布料样本与手绘设计稿" loading="lazy" width="800" height="640">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brands -->
+  <section id="brands" class="alt-bg" aria-labelledby="brandsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Brand Directory</span>
+        <h2 id="brandsTitle">日本欧洲独立网站精选名录</h2>
+        <p>以下品牌均为独立运营的日本或欧洲独立网站，覆盖服饰、器物、香氛与家居四类。使用标签可快速筛选，卡片信息包含所在地与创作方向。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="品牌标签筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="jp">日本独立网站</button>
+        <button class="filter-btn" data-filter="eu">欧洲独立网站</button>
+        <button class="filter-btn" data-filter="wear">服饰</button>
+        <button class="filter-btn" data-filter="object">器物家居</button>
+        <button class="filter-btn" data-filter="scent">香氛</button>
+      </div>
+
+      <div class="cards" id="brandGrid">
+        <article class="card" data-tags="jp wear">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=600&q=80" alt="日本独立设计师品牌工作室中的棉麻衬衫与缝纫设备" loading="lazy" width="600" height="375"></div>
+          <div class="card-body">
+            <span class="tag">日本 · 服饰</span>
+            <h3>倉敷织物研究所</h3>
+            <p>位于冈山仓敷的独立网站，以旧式织机生产厚实棉布，主理人坚持小批量染色。服饰版型宽松克制，适合日常长期穿着。</p>
+            <div class="card-meta"><span>创立 2014</span><span>冈山</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="eu wear">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=600&q=80" alt="欧洲独立服装品牌的自然光试衣空间与成衣挂架" loading="lazy" width="600" height="375"></div>
+          <div class="card-body">
+            <span class="tag warm">欧洲 · 服饰</span>
+            <h3>Atelier Norr</h3>
+            <p>来自哥本哈根的独立服装网站，以再生羊毛与有机棉为主材，系列更新节奏缓慢，强调可修补结构与中性剪裁。</p>
+            <div class="card-meta"><span>创立 2016</span><span>哥本哈根</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="jp object">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=600&q=80" alt="日本独立陶艺工坊的手作陶瓷杯与木托盘" loading="lazy" width="600" height="375"></div>
+          <div class="card-body">
+            <span class="tag">日本 · 器物</span>
+            <h3>益子土与火</h3>
+            <p>栃木益子的陶艺家自营独立网站，作品以柴烧灰釉为主，每件器物的落灰与火痕各不相同，附有烧制记录卡。</p>
+            <div class="card-meta"><span>创立 2011</span><span>栃木</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="eu object">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=600&q=80" alt="欧洲独立家居品牌的木作家具与手工编织靠垫" loading="lazy" width="600" height="375"></div>
+          <div class="card-body">
+            <span class="tag warm">欧洲 · 家居</span>
+            <h3>Maderas del Sur</h3>
+            <p>西班牙南部的小型木作独立站，使用当地橄榄木与回收松木制作家居小件，表面仅以植物蜡处理，保留木材原色。</p>
+            <div class="card-meta"><span>创立 2018</span><span>格拉纳达</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="jp scent">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=600&q=80" alt="日本独立香氛品牌的线香与香皿陈列" loading="lazy" width="600" height="375"></div>
+          <div class="card-body">
+            <span class="tag">日本 · 香氛</span>
+            <h3>淡路香室</h3>
+            <p>兵库淡路岛的线香工房独立网站，沿用传统手工搓制工艺，气味清透偏木质，包装使用和纸与再生纸浆。</p>
+            <div class="card-meta"><span>创立 2009</span><span>兵库</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="eu scent">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=600&q=80" alt="欧洲独立香氛品牌的玻璃香水瓶与植物原料" loading="lazy" width="600" height="375"></div>
+          <div class="card-body">
+            <span class="tag warm">欧洲 · 香氛</span>
+            <h3>Maison Verveine</h3>
+            <p>法国格拉斯的独立调香网站，以马鞭草与鸢尾根为主调，小批量调制并标注批次，提供可补充装以减少瓶体浪费。</p>
+            <div class="card-meta"><span>创立 2015</span><span>格拉斯</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="jp wear">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80" alt="日本独立鞋履品牌的皮革鞋履与手工缝制工具" loading="lazy" width="600" height="375"></div>
+          <div class="card-body">
+            <span class="tag">日本 · 鞋履</span>
+            <h3>浅草一靴</h3>
+            <p>东京浅草的制靴独立网站，主理人一人完成裁断与缝制，鞋楦根据亚洲脚型微调，提供长期换底维修服务。</p>
+            <div class="card-meta"><span>创立 2013</span><span>东京</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="eu object">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80" alt="欧洲独立咖啡器具品牌的陶瓷滤杯与手冲设备" loading="lazy" width="600" height="375"></div>
+          <div class="card-body">
+            <span class="tag warm">欧洲 · 器具</span>
+            <h3>Nord Kaffe Studio</h3>
+            <p>挪威奥斯陆的独立咖啡器具网站，主打手工吹制玻璃与陶瓷滤杯，设计强调水流稳定，附有冲煮参数建议卡。</p>
+            <div class="card-meta"><span>创立 2020</span><span>奥斯陆</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">当前标签下暂无收录品牌，试试切换其他标签。</p>
+
+      <div class="engage" aria-label="页面互动">
+        <button id="likeBtn" type="button">♡ 喜欢 <span id="likeCount">248</span></button>
+        <button id="favBtn" type="button">☆ 收藏清单</button>
+        <button id="copyBtn" type="button">🔗 复制本站链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Buying Guide</span>
+        <h2 id="guideTitle">通过日本欧洲独立网站购买的三个关键步骤</h2>
+        <p>独立网站与大型平台在流程上差异明显。理解下面的三步，可以显著降低沟通成本，也能更准确地判断一个独立设计师品牌是否值得长期关注。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>先确认运营主体</h3>
+          <p>打开日本或欧洲独立网站后，先查看「About」与「特定商取引法」页面。日本独立网站通常标注公司或个体经营者信息，欧洲独立网站则多有 Impressum 条款。信息完整、地址明确的站点，往往在售后上更可靠。</p>
+        </div>
+        <div class="step">
+          <h3>读懂材质与工艺说明</h3>
+          <p>独立设计师品牌的优势在细节。留意页面里对纱支、染色方式、木材含水率的描述，这些是判断品质的硬指标。若说明含糊，可先查看品牌资讯中的工坊走访记录，再决定是否下单。</p>
+        </div>
+        <div class="step">
+          <h3>规划跨境物流与税费</h3>
+          <p>欧洲独立网站多支持 DHL 或本地邮政发货，到货周期通常一至三周；日本独立网站常见 EMS 与小包直邮。下单前确认是否含税、是否支持退换，并保留好订单邮件，便于后续查询。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="alt-bg" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Journal</span>
+        <h2 id="newsTitle">日本欧洲独立网站品牌资讯</h2>
+        <p>来自日本与欧洲独立品牌的最新动态、工坊走访与季节企划记录，持续更新于本站品牌资讯栏目。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">2026 / 11 / 18</div>
+          <div>
+            <h3>冈山三家独立织造网站联合开放冬季工坊参观</h3>
+            <p>仓敷与井原一带的独立织造品牌在十二月初开放预约参观，可现场观看旧式力织机作业，并了解独立网站背后的染色流程。</p>
+          </div>
+          <span class="news-arrow" aria-hidden="true">→</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026 / 10 / 26</div>
+          <div>
+            <h3>哥本哈根独立服装网站集体发布可修补系列</h3>
+            <p>多家欧洲独立网站同步上线带有补片与替换纽扣的成衣系列，强调延长使用周期，部分品牌提供寄修服务说明。</p>
+          </div>
+          <span class="news-arrow" aria-hidden="true">→</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026 / 09 / 09</div>
+          <div>
+            <h3>淡路岛线香工房更新独立网站，新增批次查询</h3>
+            <p>该日本独立网站新增原料批次与制作日期查询功能，购买者可对照编号了解线香的熟成时长与保存建议。</p>
+          </div>
+          <span class="news-arrow" aria-hidden="true">→</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026 / 08 / 21</div>
+          <div>
+            <h3>格拉斯调香独立站推出可补充装计划</h3>
+            <p>欧洲独立香氛品牌开始提供玻璃瓶回收与补充装服务，旨在大幅减少包装材料使用，具体流程在品牌官网公布。</p>
+          </div>
+          <span class="news-arrow" aria-hidden="true">→</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于日本欧洲独立网站的常见问题</h2>
+        <p>以下是读者最常询问的几个问题，点击问题即可展开回答。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">日本和欧洲的独立网站有什么主要区别？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>日本独立网站通常更强调单一工坊与家族式经营，页面信息细致，商品更新节奏偏慢；欧洲独立网站则更多呈现设计工作室的协作模式，系列感更强，环保与可修补说明更常见。两者都适合追求小众品质的消费者，选择时可结合自身对工艺与风格的偏好。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断一个独立设计师品牌是否值得信任？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>先看运营信息是否完整，再看材质与工艺描述是否具体。独立设计师品牌如果在页面中公开工坊位置、制作周期与售后政策，通常更可靠。本站的独立品牌名录也标注了创立年份与所在地，可作为初步判断依据。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在欧洲独立网站下单，运费和关税怎么计算？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>多数欧洲独立网站会在结账时显示运费，关税则由收件地海关根据货值判断。建议下单前查看品牌的配送说明，保留订单确认邮件，并在收货时留意随附的商业发票。部分品牌会标注已含税价格，可优先选择说明清晰的站点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">本站收錄的品牌会定期更新吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>会。本站每月检查一次已收录的日本欧洲独立网站链接状态，并整理品牌资讯。若发现品牌停止运营或网站长期无法访问，会在下一轮更新中移出名录，保证清单的可用性。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">把这份日本欧洲独立网站清单留在手边</h2>
+          <p>收藏本页，即可随时回看独立品牌名录与选购指南。我们也会继续走访新的工坊，补充更多值得关注的独立设计师品牌。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="ctaFav" type="button">☆ 加入收藏</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>日本欧洲独立网站</h4>
+        <p>一份持续更新的日欧独立品牌观察清单，关注独立设计师品牌的工艺、材质与真实创作过程。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">关于本站</a></li>
+          <li><a href="#brands">独立品牌</a></li>
+          <li><a href="#guide">选购指南</a></li>
+          <li><a href="#news">品牌资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>品牌分类</h4>
+        <ul>
+          <li><a href="#brands">日本独立网站</a></li>
+          <li><a href="#brands">欧洲独立网站</a></li>
+          <li><a href="#brands">独立设计师品牌</a></li>
+          <li><a href="#brands">小众器物品牌</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与说明</h4>
+        <ul>
+          <li>内容更新：2026 年 12 月</li>
+          <li>信息以品牌官网为准</li>
+          <li>本站为独立整理平台</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 日本欧洲独立网站 · 日欧独立品牌观察站</span>
+      <span>整理自公开资料与走访笔记</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"日本欧洲独立网站",
+  "url":"https://www.nichiou-indie.example/",
+  "description":"日本欧洲独立网站精选指南，收录日欧独立设计师品牌与独立站资源，提供选品解析、品牌资讯与独立网站推荐。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"日本欧洲独立网站",
+    "foundingDate":"2019"
+  },
+  "about":["日本独立网站","欧洲独立网站","独立设计师品牌"]
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  if(navToggle && navLinks){
+    navToggle.addEventListener('click', function(){
+      var open = navLinks.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    navLinks.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#brandGrid .card');
+  var filterEmpty = document.getElementById('filterEmpty');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var tags = card.getAttribute('data-tags') || '';
+        var match = (f === 'all') || tags.indexOf(f) !== -1;
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      filterEmpty.style.display = visible === 0 ? 'block' : 'none';
+    });
+  });
+
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10) || 0;
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('like-on', liked);
+    likeBtn.firstChild.textContent = liked ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+    showToast(liked ? '感谢喜欢，已记录你的心意' : '已取消喜欢');
+  });
+
+  var favBtn = document.getElementById('favBtn');
+  var ctaFav = document.getElementById('ctaFav');
+  var faved = false;
+  function setFav(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏清单';
+    if(ctaFav){
+      ctaFav.classList.toggle('btn-primary', !faved);
+      ctaFav.textContent = faved ? '★ 已收藏本页' : '☆ 加入收藏';
+    }
+    showToast(faved ? '已加入收藏，稍后可继续浏览' : '已取消收藏');
+  }
+  favBtn.addEventListener('click', setFav);
+  if(ctaFav) ctaFav.addEventListener('click', setFav);
+
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function fallbackCopy(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(ta);
+      copyBtn.classList.add('on');
+      showToast('链接已复制，欢迎分享给同好');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        copyBtn.classList.add('on');
+        showToast('链接已复制，欢迎分享给同好');
+      }).catch(fallbackCopy);
+    } else {
+      fallbackCopy();
+    }
+  });
+
+  var faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 600){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
