@@ -1,0 +1,1018 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中文化产品综合_数字内容本地化服务_文化IP衍生开发</title>
+<meta name="description" content="中文化产品综合平台，提供数字内容本地化、文化IP衍生开发与多语种内容适配服务，覆盖出版、影视、教育、文旅等场景，助力文化产品走向多元市场。">
+<meta name="keywords" content="中文化产品综合,数字内容本地化,文化IP衍生开发,多语种内容适配,文化产品策划">
+<meta name="author" content="文枢中文化产品综合中心">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.wenshu-culture.cn/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="中文化产品综合_数字内容本地化服务_文化IP衍生开发">
+<meta property="og:description" content="从文本到影像，从出版到文旅，中文化产品综合平台以专业本地化与IP衍生能力，让文化内容被更多人读懂。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#2f5d8c;
+  --brand-deep:#1f3f63;
+  --brand-soft:#e8f0f8;
+  --accent:#c9743a;
+  --accent-soft:#fbeee4;
+  --ink:#1b2430;
+  --ink-2:#3d4a5c;
+  --muted:#68778a;
+  --line:#d8e1ea;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,63,99,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--brand-deep);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--brand-deep);}
+h1{font-size:clamp(1.7rem,3.6vw,2.7rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem);}
+h3{font-size:clamp(1.08rem,1.6vw,1.28rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+ul{margin:0 0 1em;padding-left:1.15em;color:var(--ink-2);}
+li{margin-bottom:.4em;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(16px,4vw,32px);}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 18px;z-index:999;border-radius:0 0 8px 0;}
+.skip:focus{left:0;color:#fff;}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px;}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:clamp(1rem,2.2vw,1.18rem);color:var(--brand-deep);letter-spacing:.5px;}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:36px;height:36px;flex:0 0 36px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#4a86bd);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(47,93,140,.32);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:40px;cursor:pointer;padding:0;color:var(--brand-deep);
+  font-size:1.3rem;line-height:1;
+}
+.main-nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:8px 12px;border-radius:9px;font-size:.94rem;
+  color:var(--ink-2);font-weight:600;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#eaf2fa 0%,#f7fbfe 45%,#fdf3ea 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;
+  background:radial-gradient(circle,rgba(201,116,58,.16),rgba(201,116,58,0) 68%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(22px,4vw,52px);align-items:center;padding:clamp(38px,6vw,76px) 0;}
+.hero .tag{
+  display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand);
+  font-size:.82rem;font-weight:700;padding:5px 13px;border-radius:999px;margin-bottom:16px;letter-spacing:.5px;
+}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.12rem);color:var(--ink-2);max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px;}
+.btn{
+  display:inline-block;padding:12px 24px;border-radius:11px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,93,140,.28);}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px);}
+.hero-figure{
+  background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;
+  box-shadow:var(--shadow);
+}
+.hero-figure img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-figure figcaption{font-size:.82rem;color:var(--muted);margin-top:10px;line-height:1.6;}
+
+/* ===== Section base ===== */
+section{padding:clamp(42px,6vw,74px) 0;}
+.section-head{max-width:760px;margin-bottom:clamp(22px,3vw,36px);}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;color:var(--accent);
+  letter-spacing:2px;text-transform:uppercase;margin-bottom:8px;
+}
+.section-head p{margin-bottom:0;}
+.bg-white{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* ===== Stats ===== */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,2vw,22px);}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(16px,2.4vw,26px);text-align:center;transition:transform .2s ease,box-shadow .2s ease;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.stat strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand);line-height:1.2;}
+.stat span{font-size:.88rem;color:var(--muted);}
+
+/* ===== Cards ===== */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,26px);}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(16px,2.4vw,28px);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d4e4;}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:clamp(16px,2.2vw,22px);flex:1;display:flex;flex-direction:column;}
+.card-body h3{margin-bottom:.45em;}
+.card-body p{font-size:.94rem;margin-bottom:.9em;}
+.card-tag{
+  align-self:flex-start;font-size:.76rem;font-weight:700;letter-spacing:.6px;
+  background:var(--brand-soft);color:var(--brand-deep);padding:3px 10px;border-radius:999px;margin-bottom:10px;
+}
+.card-link{margin-top:auto;font-weight:700;font-size:.9rem;}
+.card-link:hover{text-decoration:underline;}
+
+/* ===== Filter & search ===== */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:26px;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;
+}
+.filter-bar label{font-weight:700;font-size:.9rem;color:var(--brand-deep);}
+.search-input{
+  flex:1 1 220px;min-width:180px;padding:10px 14px;border:1px solid var(--line);
+  border-radius:10px;font-size:.94rem;font-family:inherit;color:var(--ink);background:#fbfdff;
+}
+.search-input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,93,140,.15);}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 15px;
+  font-size:.86rem;font-weight:600;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover,.chip:focus{background:var(--brand-soft);border-color:#b9cee2;color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.no-result{display:none;padding:26px;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* ===== Interactive controls ===== */
+.card-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;
+  border-radius:9px;padding:6px 12px;font-size:.86rem;font-weight:600;color:var(--ink-2);
+  cursor:pointer;font-family:inherit;transition:background .16s,color .16s,border-color .16s,transform .16s;
+}
+.icon-btn:hover,.icon-btn:focus{background:var(--brand-soft);border-color:#b9cee2;color:var(--brand-deep);}
+.icon-btn:active{transform:scale(.96);}
+.icon-btn.liked{background:var(--accent-soft);border-color:#e2b795;color:#9a4f1c;}
+.icon-btn.saved{background:#e9f5ee;border-color:#a9d6bc;color:#256b45;}
+.count{font-variant-numeric:tabular-nums;}
+
+/* ===== Accordion ===== */
+.faq-list{display:grid;gap:12px;max-width:860px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:1rem;
+  font-weight:700;color:var(--brand-deep);padding:16px 18px;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+}
+.faq-q:hover{background:#f4f9fd;}
+.faq-q .mark{flex:0 0 auto;font-size:1.15rem;color:var(--accent);transition:transform .22s ease;}
+.faq-q[aria-expanded="true"] .mark{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 18px;}
+.faq-a p{padding:0 0 16px;margin:0;font-size:.94rem;}
+
+/* ===== Timeline ===== */
+.timeline{list-style:none;margin:0;padding:0;max-width:880px;}
+.timeline li{position:relative;padding:0 0 26px 30px;border-left:2px solid var(--line);margin:0;}
+.timeline li:last-child{border-left-color:transparent;padding-bottom:0;}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft);
+}
+.timeline time{display:block;font-size:.82rem;font-weight:700;color:var(--accent);letter-spacing:.5px;}
+.timeline strong{display:block;color:var(--brand-deep);margin:2px 0 4px;font-size:1.02rem;}
+.timeline p{font-size:.93rem;margin:0;}
+
+/* ===== Footer ===== */
+.site-footer{background:var(--brand-deep);color:#d6e3ef;padding:clamp(38px,5vw,60px) 0 26px;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(20px,3vw,40px);}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:14px;}
+.site-footer p{color:#b3c7da;font-size:.9rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:9px;}
+.site-footer a{color:#c6d8e8;font-size:.9rem;}
+.site-footer a:hover,.site-footer a:focus{color:#fff;}
+.footer-bottom{
+  margin-top:34px;padding-top:20px;border-top:1px solid rgba(255,255,255,.16);
+  display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.84rem;color:#9fb6cb;
+}
+.footer-bottom p{margin:0;color:#9fb6cb;font-size:.84rem;}
+
+/* ===== Toast & Modal ===== */
+.toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:12px 22px;border-radius:11px;
+  font-size:.9rem;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.22);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:400;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,33,48,.55);display:none;place-items:center;
+  padding:20px;z-index:500;
+}
+.modal-mask.open{display:grid;}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:clamp(22px,4vw,34px);
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.5em;}
+.modal p,.modal ul{font-size:.94rem;}
+.modal-close{
+  margin-top:18px;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:10px 22px;font-family:inherit;font-weight:700;font-size:.92rem;cursor:pointer;
+}
+.modal-close:hover{background:var(--brand-deep);}
+
+/* ===== Back to top ===== */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.2rem;
+  cursor:pointer;box-shadow:var(--shadow);display:none;place-items:center;z-index:300;
+  transition:background .18s,transform .18s;
+}
+.to-top:hover{background:var(--brand-soft);transform:translateY(-3px);}
+.to-top.show{display:grid;}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  body{font-size:15.5px;}
+  .nav-toggle{display:block;}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:10px clamp(16px,4vw,32px) 16px;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:2px;}
+  .main-nav a{padding:11px 12px;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .hero-actions .btn{flex:1 1 auto;text-align:center;}
+  .card-actions{gap:6px;}
+  .icon-btn{flex:1 1 auto;justify-content:center;}
+  .footer-grid{grid-template-columns:1fr;}
+  .filter-bar{padding:12px;}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr;}
+  .logo{font-size:.98rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="中文化产品综合首页">
+      <span class="logo-mark" aria-hidden="true">文</span>
+      中文化产品综合
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">平台概况</a></li>
+        <li><a href="#services">服务体系</a></li>
+        <li><a href="#works">精选案例</a></li>
+        <li><a href="#process">协作流程</a></li>
+        <li><a href="#insight">行业观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">数字内容 · 本地化 · IP 衍生</span>
+        <h1 id="hero-title">中文化产品综合平台，让文化内容被更多人读懂</h1>
+        <p class="lead">我们把文本、影像、出版与文旅内容纳入同一套中文化产品综合体系，从内容梳理、语言适配到 IP 衍生开发，提供可落地、可追溯、可持续运营的整体方案。面向出版机构、影视团队、教育品牌与城市文旅项目，帮助文化产品在多语种、多场景中保持表达一致性与审美统一性。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services">查看服务体系</a>
+          <a class="btn btn-ghost" href="#works">浏览精选案例</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=70" alt="中文化产品综合团队在书架前讨论出版内容本地化方案" loading="eager" width="900" height="675">
+        <figcaption>中文化产品综合团队在内容工坊中梳理出版物的语言层级与文化语境。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="bg-white" aria-labelledby="stats-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Platform Overview</span>
+        <h2 id="stats-title">中文化产品综合的协作规模</h2>
+        <p>平台以项目制方式连接内容方、译写团队、视觉设计与渠道运营，形成稳定的中文化产品综合交付网络。以下数据反映近三年平台累计协作情况。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>1,260+</strong><span>累计交付内容项目</span></div>
+        <div class="stat"><strong>38</strong><span>覆盖语种与方言变体</span></div>
+        <div class="stat"><strong>64%</strong><span>客户次年续约比例</span></div>
+        <div class="stat"><strong>7.5天</strong><span>常规项目平均周转</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About Us</span>
+        <h2 id="about-title">什么是中文化产品综合能力</h2>
+        <p>中文化产品综合并不是单一的翻译或排版，而是把文化产品的内容内核、语言表达、视觉呈现与渠道分发整合在一起的工作方法。它要求团队既懂文化语境，也懂产品逻辑。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <h3>内容内核与语言表达的协同</h3>
+          <p>一部作品进入新的语言市场，最先遇到的往往不是词汇问题，而是语境问题。中文化产品综合强调先做内容梳理：厘清人物关系、文化典故、叙事节奏与读者预期，再进入译写环节。我们为每份内容建立术语库与风格指南，让同一品牌在不同批次、不同渠道的文本保持一致的语感。</p>
+          <p>在出版场景中，这套方法还延伸到版式注释、地图与图表说明、封面文案与腰封的本地化表达；在影视场景中，则覆盖字幕时轴、配音台本、物料宣传语与平台简介。语言适配不是替换文字，而是重建读者理解路径。</p>
+          <h3>视觉呈现与产品体验的统一</h3>
+          <p>中文化产品综合同样关注视觉层面。不同文化对色彩、留白与图像叙事有不同偏好，我们会在视觉资产进入渠道前完成适配检查，包括字体可读性、图文比例、符号含义与阅读方向。对教育类与文旅类内容，还会额外考虑信息层级与使用场景，确保产品在纸质、屏幕与现场环境中都能被顺畅使用。</p>
+        </div>
+        <div>
+          <h3>从项目交付到持续运营</h3>
+          <p>文化产品的生命力往往在首次发布之后才真正展开。中文化产品综合平台提供持续运营支持：版本迭代、渠道更新、用户反馈整理与二次内容分发。我们为长期合作客户保留完整的内容资产档案，包括多语种源文件、术语库、风格指南与视觉源稿，降低后续迭代的沟通成本。</p>
+          <h3>面向不同团队的适配方式</h3>
+          <ul>
+            <li><strong>出版与教育机构：</strong>侧重术语一致性、注释体系与版式规范，强调可审校、可追溯。</li>
+            <li><strong>影视与短内容团队：</strong>侧重节奏、口语感与平台规范，强调效率与版本管理。</li>
+            <li><strong>文旅与城市品牌：</strong>侧重在地文化表达、导览信息层级与多场景一致性。</li>
+            <li><strong>消费品牌与文化衍生：</strong>侧重品牌语气、包装文案与 IP 形象延展。</li>
+          </ul>
+          <p>无论哪类团队，中文化产品综合都坚持一个基本判断：先理解内容想说什么，再决定用什么语言说、用什么方式呈现。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services with filter/search -->
+  <section id="services" class="bg-white" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Services</span>
+        <h2 id="services-title">中文化产品综合服务体系</h2>
+        <p>按内容形态划分服务模块，支持单项委托与整体打包。输入关键词或选择标签，可快速筛选匹配的服务方向。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="serviceSearch">搜索服务</label>
+        <input class="search-input" id="serviceSearch" type="search" placeholder="例如：字幕、出版、导览、术语" aria-describedby="searchHint">
+        <span id="searchHint" hidden>输入关键词后自动筛选服务卡片</span>
+        <ul class="chips" role="group" aria-label="服务标签筛选">
+          <li><button class="chip" type="button" data-tag="all" aria-pressed="true">全部</button></li>
+          <li><button class="chip" type="button" data-tag="出版" aria-pressed="false">出版</button></li>
+          <li><button class="chip" type="button" data-tag="影视" aria-pressed="false">影视</button></li>
+          <li><button class="chip" type="button" data-tag="文旅" aria-pressed="false">文旅</button></li>
+          <li><button class="chip" type="button" data-tag="教育" aria-pressed="false">教育</button></li>
+        </ul>
+      </div>
+
+      <div class="grid-3" id="serviceGrid">
+        <article class="card" data-tags="出版 教育" data-keywords="术语库 版式 注释 审校">
+          <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=800&q=70" alt="出版编辑在中文化产品综合项目中校对书稿术语与注释" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="card-tag">出版 · 教育</span>
+            <h3>出版物本地化与术语管理</h3>
+            <p>面向图书、教材、学术读物的中文化产品综合服务，包含术语提取、风格指南编制、注释体系设计与多轮审校，确保长篇内容的表达一致性与可读性。</p>
+            <a class="card-link" href="#contact">咨询出版方案</a>
+          </div>
+        </article>
+
+        <article class="card" data-tags="影视" data-keywords="字幕 配音 台本 时轴">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="影视后期团队为中文化产品综合项目处理字幕与配音台本" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="card-tag">影视 · 内容</span>
+            <h3>影视字幕与配音台本适配</h3>
+            <p>覆盖字幕时间轴校准、口语化改写、配音台本调整与平台物料本地化，配合版本管理机制，适配长片、短剧与纪录片的多种发行节奏。</p>
+            <a class="card-link" href="#contact">咨询影视方案</a>
+          </div>
+        </article>
+
+        <article class="card" data-tags="文旅" data-keywords="导览 城市品牌 多语种 标识">
+          <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=800&q=70" alt="城市文旅导览牌上的中文化产品综合多语种信息设计" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="card-tag">文旅 · 城市</span>
+            <h3>文旅导览与城市内容适配</h3>
+            <p>为景区、博物馆与城市品牌提供导览文本、展陈说明与多语种标识的中文化产品综合方案，兼顾信息层级、现场可读性与在地文化表达。</p>
+            <a class="card-link" href="#contact">咨询文旅方案</a>
+          </div>
+        </article>
+
+        <article class="card" data-tags="教育" data-keywords="课程 学习材料 分层 评估">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=70" alt="教育团队在为中文化产品综合课程材料做分层内容设计" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="card-tag">教育 · 课程</span>
+            <h3>课程与学习材料内容设计</h3>
+            <p>针对在线课程、研学手册与教师用书，提供内容分层、示例改写与练习本地化，让知识点在不同学习场景中保持清晰、连贯、可评估。</p>
+            <a class="card-link" href="#contact">咨询教育方案</a>
+          </div>
+        </article>
+
+        <article class="card" data-tags="出版 影视 文旅" data-keywords="IP 形象 衍生 授权 视觉">
+          <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=800&q=70" alt="文化IP衍生品陈列，体现中文化产品综合的形象延展设计" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="card-tag">IP · 衍生</span>
+            <h3>文化 IP 衍生与形象延展</h3>
+            <p>从角色设定、世界观梳理到包装文案与联名物料，中文化产品综合方法帮助 IP 在图书、影像、展陈与文创之间保持一致的语气与视觉识别。</p>
+            <a class="card-link" href="#contact">咨询 IP 方案</a>
+          </div>
+        </article>
+
+        <article class="card" data-tags="出版 影视 文旅 教育" data-keywords="多语种 分发 版本 渠道">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="中文化产品综合团队进行多语种内容渠道分发与版本管理" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="card-tag">综合 · 运营</span>
+            <h3>多语种内容分发与版本管理</h3>
+            <p>统一管理多语种源文件、审校记录与渠道版本，提供分发清单、更新日志与反馈归集，让中文化产品综合交付在长期运营中保持可控。</p>
+            <a class="card-link" href="#contact">咨询分发方案</a>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有匹配的服务方向，试试更宽泛的关键词，或直接联系我们说明需求。</p>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Selected Works</span>
+        <h2 id="works-title">中文化产品综合精选案例</h2>
+        <p>以下案例展示不同内容形态下的中文化产品综合实践，涵盖出版、影像、文旅与文创方向。你可以为喜欢的案例点赞或收藏，方便后续回顾。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=900&q=70" alt="中文化产品综合项目中的艺术类图书双语版本陈列" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="card-tag">出版案例</span>
+            <h3>艺术图录的双语注释体系重建</h3>
+            <p>项目涉及 320 页图录、近 900 条作品说明。中文化产品综合团队重新梳理术语层级，把艺术家名、流派名与技法说明拆分为三级注释，并统一图注位置与行距。最终版本在保持原书设计语言的同时，显著降低了读者在跨语境阅读中的停顿次数。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="86" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <span class="count">86</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="label">收藏</span></button>
+              <button class="icon-btn copy-btn" type="button" data-url="#works" data-title="艺术图录的双语注释体系重建">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="纪录片中文化产品综合字幕与配音台本适配的后期工作场景" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="card-tag">影视案例</span>
+            <h3>人文纪录片的字幕节奏调校</h3>
+            <p>六集系列纪录片面向多个发行平台。中文化产品综合团队以访谈原声为基准，重写字幕断句逻辑，控制单行字数与停留时长，并为不同平台输出两套字幕版本。项目同时整理专有名词对照表，供后续宣发物料复用。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="124" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <span class="count">124</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="label">收藏</span></button>
+              <button class="icon-btn copy-btn" type="button" data-url="#works" data-title="人文纪录片的字幕节奏调校">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=900&q=70" alt="城市历史街区导览系统体现中文化产品综合的多语种信息设计" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="card-tag">文旅案例</span>
+            <h3>历史街区导览的信息层级优化</h3>
+            <p>项目覆盖一条历史街区的 26 处点位。中文化产品综合团队按「一眼可读、三步可懂」原则重构导览牌信息：主标题、年代、两行说明与延伸二维码各归其位，并同步适配多语种版面，兼顾步行浏览与停留阅读两种节奏。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="67" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <span class="count">67</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="label">收藏</span></button>
+              <button class="icon-btn copy-btn" type="button" data-url="#works" data-title="历史街区导览的信息层级优化">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=70" alt="研学手册与课程材料的中文化产品综合分层内容设计" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <span class="card-tag">教育案例</span>
+            <h3>研学手册的分层内容改写</h3>
+            <p>面向不同年龄段读者，团队将同一主题拆解为三个阅读层级，分别匹配图例密度、句子长度与任务设计。中文化产品综合方法在此用于统一知识表述边界，避免多层版本之间出现概念漂移，同时保留现场使用所需的轻量结构。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="41" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <span class="count">41</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> <span class="label">收藏</span></button>
+              <button class="icon-btn copy-btn" type="button" data-url="#works" data-title="研学手册的分层内容改写">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process timeline -->
+  <section id="process" class="bg-white" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Workflow</span>
+        <h2 id="process-title">中文化产品综合的协作流程</h2>
+        <p>项目从需求梳理到交付复盘共五个阶段，每一阶段都有明确产出物与确认节点，减少反复沟通。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time>阶段一 · 需求梳理</time>
+          <strong>内容诊断与目标确认</strong>
+          <p>了解内容形态、目标读者、渠道限制与预算范围，输出需求说明与风险清单。此阶段会明确哪些内容必须保留原貌，哪些可以适度改写。</p>
+        </li>
+        <li>
+          <time>阶段二 · 方案设计</time>
+          <strong>术语库、风格指南与排期</strong>
+          <p>建立项目术语表与写作风格指南，确定审校轮次、交付格式与关键节点。对长篇内容，额外提供样章试译供确认语感。</p>
+        </li>
+        <li>
+          <time>阶段三 · 内容生产</time>
+          <strong>译写、设计适配与多轮审校</strong>
+          <p>中文化产品综合团队并行推进文本与视觉工作，按阶段提交半成品，便于客户尽早发现方向偏差，避免末期大幅返工。</p>
+        </li>
+        <li>
+          <time>阶段四 · 质量复核</time>
+          <strong>一致性检查与场景测试</strong>
+          <p>核对术语一致性、图文对应关系、平台规范与可读性指标。文旅与教育项目会追加现场或课堂场景的可用性检查。</p>
+        </li>
+        <li>
+          <time>阶段五 · 交付与复盘</time>
+          <strong>资产归档与后续支持</strong>
+          <p>交付源文件、术语库与更新日志，整理本次项目的经验条目，形成可复用的中文化产品综合资产，支持后续版本迭代。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Insight -->
+  <section id="insight" aria-labelledby="insight-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Insight</span>
+        <h2 id="insight-title">行业观察与内容解析</h2>
+        <p>围绕中文化产品综合的实践变化，我们整理了几条值得关注的趋势，供内容团队参考。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="card-tag">趋势</span>
+            <h3>术语管理正在前移</h3>
+            <p>越来越多团队在内容立项阶段就建立术语表，而不是等译写完成后再统一。这一变化让中文化产品综合的协作重心前移，也降低了后期返工率。对长篇系列内容，早期术语投入通常能在第二轮迭代中收回成本。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="card-tag">方法</span>
+            <h3>短内容推动风格轻量化</h3>
+            <p>短剧、短视频与图文卡片对语言节奏提出更高要求。中文化产品综合在短内容场景中更强调句子可切分、信息前置与口语感，字幕与图文说明的写法差异也因此被重新界定。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="card-tag">场景</span>
+            <h3>导览内容走向分层阅读</h3>
+            <p>城市文旅项目普遍采用「短标题 + 一句说明 + 延伸内容」的分层结构。这种结构对中文化产品综合提出新的排版适配要求：同一信息要在牌面、手册与移动端保持一致的层级逻辑，而非简单复制。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="card-tag">工具</span>
+            <h3>审校记录成为重要资产</h3>
+            <p>审校批注本身包含大量风格判断。把这些判断沉淀为可检索的记录，能让新成员快速理解既有规范，也让中文化产品综合项目的交接更平稳。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="card-tag">设计</span>
+            <h3>图文比例影响理解成本</h3>
+            <p>在跨语境阅读中，图表与说明文字的对应关系比装饰性更重要。适度降低图注密度、提高指向清晰度，往往比增加信息量更有效，这也是中文化产品综合视觉适配的常见调整方向。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="card-tag">运营</span>
+            <h3>版本管理需要统一入口</h3>
+            <p>多渠道发行容易产生版本分叉。建立统一的版本清单与更新日志，能让中文化产品综合交付在长期运营中保持可追溯，减少渠道间表述不一致的情况。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-white" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于中文化产品综合的常见问答</h2>
+        <p>点击问题展开答案。若仍有疑问，可通过页面底部联系方式与我们沟通。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">中文化产品综合与传统翻译服务有什么区别？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>传统翻译以语言转换为主，而中文化产品综合把内容梳理、术语管理、视觉适配与渠道分发纳入同一流程。它关注的不只是「译得对」，还包括读者能否顺畅理解、产品在不同场景中是否保持一致体验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">项目一般需要多长时间？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规体量的内容项目平均周转约 7.5 天，长篇出版或系列影视内容会按阶段拆分排期。具体周期取决于内容总量、审校轮次与视觉适配范围，我们在需求梳理阶段会给出明确时间表。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">是否支持多语种同时交付？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>支持。平台覆盖 38 个语种与方言变体，可通过统一的术语库与风格指南并行推进，并在交付前做一致性核对，避免不同语种之间出现表述分歧。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">内容资产如何保存与交接？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>项目结束后会交付源文件、术语库、风格指南与更新日志。长期合作客户可保留完整档案，后续迭代时无需重新整理基础资料，降低沟通成本。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">教育类内容如何保证表述准确？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>教育类项目会增加概念边界核对环节，由内容审校与学科顾问共同确认知识点表述，并对分层版本做交叉检查，确保不同阅读层级之间不出现概念漂移。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Contact</span>
+        <h2 id="contact-title">开启你的中文化产品综合项目</h2>
+        <p>告诉我们内容形态、目标场景与期望周期，我们会在两个工作日内给出初步建议与协作方式。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <h3>联系信息</h3>
+          <ul>
+            <li>项目咨询邮箱：hello@wenshu-culture.cn</li>
+            <li>协作时间：周一至周五 09:30–18:30</li>
+            <li>办公地点：城市文化创意园区 B 座 4 层</li>
+            <li>合作方式：单项委托、阶段协作、长期内容托管</li>
+          </ul>
+          <p>我们更希望先听到内容本身的故事：它面向谁、想解决什么问题、目前卡在哪个环节。带着这些问题来沟通，往往比一份完整需求文档更有效。</p>
+        </div>
+        <div>
+          <h3>提交项目线索</h3>
+          <p>点击下方按钮，查看项目线索填写清单与建议准备材料。清单涵盖内容概况、目标读者、渠道限制与时间预期，帮助双方更快对齐。</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" type="button" id="openSubmit">查看线索清单</button>
+            <button class="btn btn-ghost" type="button" id="shareBtn">分享本页</button>
+          </div>
+          <p style="margin-top:18px;font-size:.88rem;color:var(--muted);">页面内容更新于 2026 年 12 月，后续如有服务调整将以最新说明为准。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>中文化产品综合平台</h3>
+        <p>以内容理解为起点，连接语言、视觉与渠道，为文化产品提供可持续的中文化产品综合协作支持。</p>
+      </div>
+      <div>
+        <h3>服务方向</h3>
+        <ul>
+          <li><a href="#services">出版物本地化</a></li>
+          <li><a href="#services">影视字幕与台本</a></li>
+          <li><a href="#services">文旅导览内容</a></li>
+          <li><a href="#services">课程材料设计</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">平台概况</a></li>
+          <li><a href="#works">精选案例</a></li>
+          <li><a href="#process">协作流程</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与关注</h3>
+        <ul>
+          <li><a href="#contact">项目咨询</a></li>
+          <li><a href="#insight">行业观察</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 中文化产品综合平台 · 内容与案例说明仅用于展示协作方法</p>
+      <p>中文化产品综合 · 数字内容本地化 · 文化 IP 衍生开发</p>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">项目线索清单</h3>
+    <p>准备以下信息，能帮助中文化产品综合团队更快理解你的项目：</p>
+    <ul>
+      <li>内容形态与大致体量，例如图书页数、视频集数、点位数量。</li>
+      <li>目标读者与使用场景，包括发行渠道与阅读环境。</li>
+      <li>现有资料状态，是否已有术语表、风格指南或视觉源稿。</li>
+      <li>时间预期与关键节点，例如首发时间、审校轮次安排。</li>
+      <li>特别关注点，例如文化表达边界、平台规范或版式限制。</li>
+    </ul>
+    <p>将以上信息发送至 hello@wenshu-culture.cn，我们会回复初步建议与协作方式。</p>
+    <button class="modal-close" id="modalClose" type="button">关闭</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕' : '☰';
+      navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+        navToggle.setAttribute('aria-label','展开导航菜单');
+      }
+    });
+  }
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* 服务筛选：搜索 + 标签 */
+  var grid = document.getElementById('serviceGrid');
+  var searchInput = document.getElementById('serviceSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var noResult = document.getElementById('noResult');
+  var cards = grid ? Array.prototype.slice.call(grid.querySelectorAll('.card')) : [];
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput ? searchInput.value.trim().toLowerCase() : '';
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var kws = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = activeTag === 'all' || tags.indexOf(activeTag.toLowerCase()) > -1;
+      var qOk = q === '' || text.indexOf(q) > -1 || kws.indexOf(q) > -1 || tags.indexOf(q) > -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(noResult) noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeTag = chip.getAttribute('data-tag');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var countEl = btn.querySelector('.count');
+      var next = liked ? base : base + 1;
+      btn.setAttribute('aria-pressed', liked ? 'false' : 'true');
+      btn.classList.toggle('liked', !liked);
+      if(countEl) countEl.textContent = next;
+      showToast(liked ? '已取消点赞' : '感谢点赞，已记录你的关注');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      btn.classList.toggle('saved', !saved);
+      var label = btn.querySelector('.label');
+      var icon = btn.querySelector('span[aria-hidden="true"]');
+      if(label) label.textContent = saved ? '收藏' : '已收藏';
+      if(icon) icon.textContent = saved ? '☆' : '★';
+      showToast(saved ? '已取消收藏' : '已加入收藏，可稍后回顾');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.getAttribute('data-title') || document.title;
+      var url = location.href.split('#')[0] + (btn.getAttribute('data-url') || '');
+      var text = title + ' ' + url;
+      function done(){ showToast('链接已复制，可分享给同事'); }
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); done(); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(fallback);
+      }else{
+        fallback();
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(!panel) return;
+      if(expanded){
+        panel.style.maxHeight = '0px';
+      }else{
+        panel.style.maxHeight = panel.scrollHeight + 40 + 'px';
+      }
+    });
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var openSubmit = document.getElementById('openSubmit');
+  function openModal(){
+    if(modalMask){ modalMask.classList.add('open'); }
+    if(modalClose){ modalClose.focus(); }
+  }
+  function closeModal(){
+    if(modalMask){ modalMask.classList.remove('open'); }
+    if(openSubmit){ openSubmit.focus(); }
+  }
+  if(openSubmit) openSubmit.addEventListener('click', openModal);
+  if(modalClose) modalClose.addEventListener('click', closeModal);
+  if(modalMask){
+    modalMask.addEventListener('click', function(e){
+      if(e.target === modalMask) closeModal();
+    });
+  }
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask && modalMask.classList.contains('open')) closeModal();
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var data = {
+        title: document.title,
+        text: '中文化产品综合平台：数字内容本地化与文化 IP 衍生开发',
+        url: location.href
+      };
+      if(navigator.share){
+        navigator.share(data).catch(function(){ showToast('已取消分享'); });
+      }else{
+        showToast('可复制地址栏链接分享，或使用浏览器分享功能');
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if(!toTop) return;
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+  onScroll();
+
+  /* 导航活动状态 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href');
+    return id && id.length > 1 ? document.querySelector(id) : null;
+  });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){ a.classList.remove('active'); });
+          var idx = sections.indexOf(entry.target);
+          if(idx > -1) navLinks[idx].classList.add('active');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "中文化产品综合平台",
+      "url": "https://www.wenshu-culture.cn/",
+      "description": "提供数字内容本地化、文化IP衍生开发与多语种内容适配服务的中文化产品综合平台。",
+      "email": "hello@wenshu-culture.cn",
+      "areaServed": "CN",
+      "knowsAbout": ["数字内容本地化", "文化IP衍生开发", "多语种内容适配", "文旅导览内容设计"]
+    },
+    {
+      "@type": "WebSite",
+      "name": "中文化产品综合平台",
+      "url": "https://www.wenshu-culture.cn/",
+      "inLanguage": "zh-CN",
+      "description": "中文化产品综合平台官方网站，介绍出版、影视、文旅与教育场景下的内容本地化与IP衍生服务。",
+      "publisher": {
+        "@type": "Organization",
+        "name": "中文化产品综合平台"
+      }
+    }
+  ]
+}
+</script>
+</body>
+  </html>
